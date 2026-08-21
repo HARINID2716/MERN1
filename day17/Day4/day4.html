@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Web Page</title>
+</head>
+<body>
+
+<h1 id="title">Original Text</h1>
+<button onclick="changeText()">Change Text</button>
+<script>
+    function changeText() {
+        const heading = document.getElementById("title");
+        if (heading.textContent === "Original Text") {
+            heading.textContent = "Text Changed";
+        } else {
+            heading.textContent = "Original Text";
+        }
+    }
+</script>
+
+<br><br>
+
+<div id="box">
+    <h2>old</h2>
+</div>
+<button onclick="changeeText()">Change Text</button>
+<script>
+    function changeeText() {
+        const heading = document.getElementById("box");
+        heading.innerHTML = `
+            <h2>New heading</h2>
+            <p>New function</p>
+        `;
+    }
+</script>
+<br><br>
+<h1 id="n1">Hello World</h1>
+<p class="mesg">This is web page</p>
+<script>
+    const heading=document.querySelector("n1");
+    const paragraph=document.querySelector("mesg");
+    console.log(heading);
+    console.log(paragraph);
+</script>
+<br><br>
+<input id="nameInput" type="text" placeholder="Entr Your Name">
+        <button onclick="showName()">Submit</button>
+        <h2 id="result"></h2>
+        <script>
+            function showName(){
+                const name=document.getElementById("nameInput").value;
+                document.getElementById("result").textContent=Hello + "name";
+                document.getElementById("result").style.backgroundColor="lightgreen";
+            }
+        </script>
+        <h1 id="n2">Hello World</h1>
+        <button id="button">Click Me</button>
+        <script>
+            const button = document.getElementById("button");
+            button.addEventListener("mouseout",function(){
+                document.getElementById("n2").textContent="button hovered!";
+            });
+        </script>
+        <style>
+            #button{
+                background-color: brown;
+            }
+            
+        </style>
+
+</body>
+</html>
+

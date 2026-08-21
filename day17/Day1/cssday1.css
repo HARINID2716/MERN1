@@ -1,0 +1,92 @@
+body{
+    background-color: rgb(112, 112, 76);
+}
+p{
+    font-size: 25pt;
+    margin-left:10px;
+    margin-top:0px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 10px;
+    background-color: rgb(235, 247, 193);
+    border: 3px solid rgb(92, 51, 3);
+
+}
+#sp{
+    color: aqua;
+}
+.tp{
+    color: rgb(232, 167, 167);
+}
+h5{
+    color: rgb(188, 47, 47);
+    font-size: 25pt;
+    font-style: oblique;
+}
+.container{
+    background-color:rgb(217, 239, 186);
+    height:200px;
+    width:800px;
+}
+.container1{
+    background-color: rgb(225, 167, 211);
+    height: 300px;
+    width: 800px;
+    margin: 0 auto;
+    font-size: 45pt;
+    text-align: center;
+    border: 2px solid rgb(188, 47, 47);
+    overflow: hidden;
+}
+.box1{
+    background-color: rgb(150, 212, 221);
+    height: 277px;
+    width: 100px;
+    margin: 9px;
+    padding-left: 15px;
+    float: left;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+.container2{
+    background-color: rgb(225, 167, 211);
+    height: 240px;
+    width: 400px;
+    font-size: 35pt;
+    margin: 0 auto;
+    border: 2px solid rgb(234, 89, 215);
+}
+.box2{
+    background-color: rgb(150, 212, 221);
+    height: 100px;
+    width: 100px;
+    margin: 9px;
+    padding-left: 15px;
+    float: left;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.container3{
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    border:2px solid rgb(223, 53, 189);
+    width: 315px;
+    margin: auto;
+    overflow: hidden;
+    gap: 20px;
+    
+    
+}
+.box3{
+    background-color: rgb(150, 212, 221);
+    height: 100px;
+    width: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
